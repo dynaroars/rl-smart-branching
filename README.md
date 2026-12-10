@@ -16,7 +16,7 @@ solving 11% more instances while reducing branch exploration by 50%.
 
 ![Motivating Example: Greedy FSB vs. Guided RSB Branching](assets/motivating_example.png)
 
-*Motivating example: greedy FSB picks $n_{21}$ ($\omega_{21}=0.5$), leaving $n_{22}$ unstable and requiring 2 steps (4 branches). RSB reweights scores ($\omega' = a \odot \omega$) to prioritize the earlier, wider-bound neuron $n_{11}$ ($\omega'_{11}=0.18 > \omega'_{21}=0.15$), stabilizing downstream neurons and proving UNSAT in 1 step (2 branches).*
+*Motivating example: greedy FSB picks n<sub>21</sub> (ω<sub>21</sub> = 0.5), leaving n<sub>22</sub> unstable and requiring 2 steps (4 branches). RSB reweights scores (ω' = a ⊙ ω) to prioritize the earlier, wider-bound neuron n<sub>11</sub> (ω'<sub>11</sub> = 0.18 > ω'<sub>21</sub> = 0.15), stabilizing downstream neurons and proving UNSAT in 1 step (2 branches).*
 
 ### Folder Structure
 
